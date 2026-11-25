@@ -36,6 +36,7 @@ h1,h2{font-family:var(--display);font-style:italic;font-weight:800;line-height:1
 .cs-btn.magenta{background:#CB6BB9}
 .cs-btn.big{font-size:1.2rem;padding:14px 24px}
 
+
 /* Home: hero */
 .hero{padding-top:48px;padding-bottom:48px}
 .hero img{border-radius:18px;width:100%}
@@ -230,10 +231,10 @@ h1,h2{font-family:var(--display);font-style:italic;font-weight:800;line-height:1
 .tos-intro{text-align:center;padding-bottom:28px}
 .tos-card{max-width:780px;margin:0 auto 20px;border-radius:14px;padding:26px 40px 32px}
 .tos-card h2{font-family:var(--body);font-style:normal;font-weight:800;text-transform:uppercase;text-align:center;font-size:1.6rem;margin-bottom:18px}
-.tos-card ul{list-style:none;font-size:.78rem}
+.tos-card ul{list-style:disc;padding-left:1.25rem;font-size:.78rem}
 .tos-card li{margin-bottom:2px}
-.tos-card.g{background:linear-gradient(#F5F5E4,#DDE3A2)}.tos-card.g h2{color:var(--green)}
-.tos-card.p{background:linear-gradient(#FCEFFA,#EBC4E3)}.tos-card.p h2{color:var(--magenta)}
+.tos-card.g{background:linear-gradient(#F5F5E4,#DDE3A2)}.tos-card.g h2{color:var(--green)}.tos-card.g li::marker{color:var(--green)}
+.tos-card.p{background:linear-gradient(#FCEFFA,#EBC4E3)}.tos-card.p h2{color:var(--magenta)}.tos-card.p li::marker{color:var(--magenta)}
 
 /* ===== Category tabs, hover state + fullscreen lightbox (Bootstrap tabs + modal, no custom JS) ===== */
 .cat-tab{background:none;border:0;padding:2px 6px;color:inherit;font:inherit;text-transform:uppercase;border-radius:4px;cursor:pointer}
